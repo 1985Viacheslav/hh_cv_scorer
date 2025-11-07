@@ -1,0 +1,7 @@
+.venv/
+venv/
+__pycache__/
+.project1/secrets.toml
+.env
+secrets.toml
+hh.md
